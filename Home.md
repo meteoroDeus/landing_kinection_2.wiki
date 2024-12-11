@@ -1,4 +1,7 @@
-el logo al centro del video lo pondría en la esquina izquierda superior y dejar el video limpio sin gráfica encima. También sacar el isotipo.
+### ## # el logo al centro del video lo pondría en la esquina izquierda superior y dejar el video limpio sin gráfica encima. También sacar el isotipo.
+
+
+
 si es posible el video lo achicaría un poco o recortaría abajo con tal de ver la primera línea de datos con fondo limpio (sobre caja blanca). Además, eliminar el logo de kinection que está con fondo naranjo que aparece en el video (al inicio).
 Eliminaría los menus de arriba. Solo dejaría la caja de reviews con el concepto pre-venta. Al hacer click te lleva abajo a un formulario para comprar.
 También sacaría el descuento y lo dejaría en el formulario de preventa (20%).
